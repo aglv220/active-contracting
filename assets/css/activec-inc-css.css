@@ -4,6 +4,18 @@ GLOBAL STYLES ACTIVE CONTRACTING INIC - VERSIÓN 1.0
 ######################################################
 ******************************************************/
 
+/* COPYRIGHT */
+
+a.team-developer {
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.5s;
+}
+
+a.team-developer:hover {
+    text-shadow: 0px 0px 2px #b7ff00;
+}
+
 /* SLIDER BAR HEADER TOP */
 
 .ms-slidebar-header {
